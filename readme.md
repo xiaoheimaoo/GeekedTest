@@ -8,7 +8,7 @@
     <img src="assets/icon.png">
 </div>
 
-Version: v1.9.9-0b603f
+Version: v1.9.10-e97d6e
 
 ---
 
